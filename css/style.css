@@ -1,0 +1,224 @@
+@import url('https://fonts.googleapis.com/css2?family=Autour+One&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Oregano:ital@0;1&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Permanent+Marker&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Chelsea+Market&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Fuzzy+Bubbles:wght@400;700&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  max-width: 100%;
+  overflow-x: hidden;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: rgb(249, 223, 190);
+}
+
+.barra-superior {
+  width: 100%;
+  background-color: #ffffff;
+  border-bottom: 2px solid #800020;
+  padding: 15px 40px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.menu-navegacion {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  align-items: center;
+}
+
+.enlace-menu {
+  text-decoration: none;
+  color: #333333;
+  font-weight: bold;
+  font-size: 15px;
+  letter-spacing: 1px;
+  font-family: Arial, sans-serif;
+  transition: color 0.3s ease;
+}
+
+.enlace-menu:hover {
+  color: #800020;
+}
+
+h1,
+h2,
+h3,
+p {
+  text-align: center;
+}
+
+.t-especial {
+  font-family: 'Oregano', cursive;
+  color: #800020;
+}
+
+p {
+  font-size: 20px;
+  font-family: 'Fuzzy Bubbles', cursive, sans-serif;
+}
+
+.ubi {
+  width: 90%;
+  max-width: 100%;
+  height: auto;
+  margin: 5% auto;
+  border-radius: 15px;
+  background-color: burlywood;
+  padding: 10px;
+}
+
+/* Página Menú / Productos */
+.grid-productos {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  align-items: flex-start;
+  margin-top: 20px;
+  padding: 0 15px;
+  width: 100%;
+}
+
+.tarjeta-producto {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 30%;
+  min-width: 180px;
+  text-align: center;
+  cursor: pointer;
+}
+
+.imagen-producto {
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  object-fit: contain;
+  transition: transform 0.2s ease;
+}
+
+.tarjeta-producto:hover .imagen-producto {
+  transform: scale(1.05);
+}
+
+.nombre-categoria {
+  font-family: 'Autour One', sans-serif;
+  font-size: 16px;
+  margin-top: 8px;
+}
+
+.lista {
+  font-size: 20px;
+  font-family: 'Chelsea Market', cursive, sans-serif;
+}
+
+.lista-menu {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto;
+  max-width: 100%;
+}
+
+.img {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  max-width: 100%;
+}
+
+.img img {
+  width: 80%;
+  max-width: 100%;
+  height: auto;
+  border-radius: 15px;
+}
+html {
+  scroll-behavior: smooth;
+}
+
+section {
+  scroll-margin-top: 70px;
+}
+
+@media (max-width: 600px) {
+  .barra-superior {
+    padding: 12px 16px;
+  }
+
+  .menu-navegacion {
+    gap: 16px;
+  }
+
+  .t-especial {
+    font-size: 35px;
+  }
+
+  h2 {
+    font-size: 30px;
+  }
+
+  .ubi {
+    margin: 30px auto;
+  }
+
+  .grid-productos {
+    gap: 12px;
+    padding: 0 10px;
+  }
+
+  .tarjeta-producto {
+    width: 45%;
+    min-width: 0;
+  }
+
+  .nombre-categoria {
+    font-family: 'Autour One', sans-serif;
+    font-size: 12px;
+    line-height: 1.2;
+    margin-top: 5px;
+  }
+
+  .lista-menu {
+    padding: 5px 12px;
+  }
+
+  .lista {
+    font-size: 14px;
+    font-family: 'Chelsea Market', cursive, sans-serif;
+    margin-left: 0;
+  }
+
+  p {
+    font-size: 18px;
+    padding: 0 10px;
+  }
+
+  .img img {
+    margin-top: 10px;
+    width: 90%;
+    height: auto;
+    border-radius: 15px;
+  }
+
+  .nota {
+    font-size: 14px;
+    font-family: 'Fuzzy Bubbles', cursive, sans-serif;
+  }
+  html {
+  scroll-behavior: smooth;
+}
+section {
+  scroll-margin-top: 70px;
+}
+}
